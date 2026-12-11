@@ -13,11 +13,29 @@ with sync_playwright() as p:
     assert page.evaluate('Array.from(document.images).every(x=>x.naturalWidth && !x.title)')
     assert not page.inner_text('#grid').strip()
     guess = page.locator('#guess')
-    guess.press_sequentially('Nigeria', delay=40)
-    guess.fill('Niger')
-    page.wait_for_timeout(1000)
-    guess.fill('Nigeria')
-    guess.fill('wrong')
+    submit = page.locator('#submit')
+    assert guess.is_disabled() and submit.is_disabled()
+    assert page.locator('#grid button:enabled').count() == 197
+    maldives = page.locator('#grid button:has(img[src$="/mv.svg"])')
+    maldives.click()
+    assert maldives.get_attribute('aria-pressed') == 'true'
+    assert guess.evaluate('el=>el===document.activeElement')
+    guess.fill('Fiji')
+    guess.press('Enter')
+    assert page.inner_text('#feedback') == 'Incorrect. Try again!'
+    assert page.inner_text('#score') == '0'
+    assert not page.inner_text('#grid').strip()
+    assert page.evaluate('Array.from(document.querySelectorAll("progress")).every(x=>x.value===0)')
+    guess.fill('Maldives')
+    page.wait_for_timeout(1100)
+    assert page.inner_text('#score') == '0'
+    submit.click()
+    assert maldives.is_disabled() and maldives.inner_text() == 'Maldives'
+    assert guess.is_disabled() and not guess.input_value()
+    assert page.locator('progress[aria-label="Asia"]').evaluate('x=>x.value') == 1
+    page.locator('#grid img[src$="/us.svg"]').click()
+    guess.fill('U.S.A.')
+    guess.press('Enter')
     assert page.inner_text('#score') == '2'
     assert page.inner_text('time') != '00:00'
     page.reload(wait_until='networkidle')
@@ -26,6 +44,7 @@ with sync_playwright() as p:
     page.evaluate('window.scrollTo(0,1500)')
     for sel in ['#guess','#regions']:
         assert 0 <= page.locator(sel).bounding_box()['y'] < 50
+    page.locator('#grid button:enabled').first.click()
     page.click('#give')
     page.click('[value=cancel]')
     assert guess.is_enabled()
@@ -43,14 +62,15 @@ with sync_playwright() as p:
         assert page.evaluate('Array.from(document.querySelectorAll("#grid span")).every(x=>x.offsetHeight<=30)'),width
     page.click('#restart')
     page.click('#confirm')
-    page.wait_for_selector('#guess:enabled')
+    page.wait_for_selector('#grid button:enabled')
     assert page.evaluate(order) != original
     page.evaluate('''async ()=>{
       const input=document.querySelector("input")
       for(const country of await (await fetch("data/countries.json")).json()){
+        document.querySelector('#grid img[src$="/'+country.id+'.svg"]').parentElement.click()
         input.value=country.name
         input.dispatchEvent(new Event("input"))
-        if(input.value)input.dispatchEvent(new KeyboardEvent("keydown",{key:"Enter"}))
+        input.form.requestSubmit()
       }
     }''')
     assert page.inner_text('#score') == '197' and guess.is_disabled()

@@ -40,28 +40,29 @@
         </div>
       </div>
       <p id="intro">
-        Name all the countries in any order. Correct answers appear
-        automatically.
+        Select a flag, type the country name, then press Enter or Submit.
       </p>
       <p hidden id="warning">
         Browser storage unavailable. Progress won’t be saved.
       </p>
       <div class="layout">
         <section class="controls">
-          <div class="input">
+          <form class="input">
             <svg viewBox="0 0 24 24">
               <circle cx="10" cy="10" r="7" />
               <path d="m15 15 6 6" /></svg
             ><input
               id="guess"
               aria-label="Country name"
-              placeholder="Type a country name…"
+              placeholder="Select a flag first"
               autocomplete="off"
               autocapitalize="off"
               spellcheck="false"
               disabled
-            /><span id="feedback" role="status"></span>
-          </div>
+            />
+            <button id="submit" disabled>Submit</button>
+          </form>
+          <div id="feedback" role="status"></div>
           <div class="overall">
             <div><b id="score">0</b> / <span id="total"></span> guessed</div>
             <progress aria-label="Overall progress" value="0"></progress
