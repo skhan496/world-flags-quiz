@@ -1,0 +1,1308 @@
+[
+  {
+    "id": "af",
+    "name": "Afghanistan",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "ao",
+    "name": "Angola",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "al",
+    "name": "Albania",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "ad",
+    "name": "Andorra",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "ae",
+    "name": "United Arab Emirates",
+    "continent": "Asia",
+    "aliases": [
+      "UAE",
+      "Emirates"
+    ]
+  },
+  {
+    "id": "ar",
+    "name": "Argentina",
+    "continent": "South America",
+    "aliases": []
+  },
+  {
+    "id": "am",
+    "name": "Armenia",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "ag",
+    "name": "Antigua and Barbuda",
+    "continent": "North America",
+    "aliases": [
+      "Antigua"
+    ]
+  },
+  {
+    "id": "au",
+    "name": "Australia",
+    "continent": "Oceania",
+    "aliases": []
+  },
+  {
+    "id": "at",
+    "name": "Austria",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "az",
+    "name": "Azerbaijan",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "bi",
+    "name": "Burundi",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "be",
+    "name": "Belgium",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "bj",
+    "name": "Benin",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "bf",
+    "name": "Burkina Faso",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "bd",
+    "name": "Bangladesh",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "bg",
+    "name": "Bulgaria",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "bh",
+    "name": "Bahrain",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "bs",
+    "name": "Bahamas",
+    "continent": "North America",
+    "aliases": [
+      "The Bahamas"
+    ]
+  },
+  {
+    "id": "ba",
+    "name": "Bosnia and Herzegovina",
+    "continent": "Europe",
+    "aliases": [
+      "Bosnia",
+      "Bosnia Herzegovina"
+    ]
+  },
+  {
+    "id": "by",
+    "name": "Belarus",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "bz",
+    "name": "Belize",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "bo",
+    "name": "Bolivia",
+    "continent": "South America",
+    "aliases": []
+  },
+  {
+    "id": "br",
+    "name": "Brazil",
+    "continent": "South America",
+    "aliases": [
+      "Brasil"
+    ]
+  },
+  {
+    "id": "bb",
+    "name": "Barbados",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "bn",
+    "name": "Brunei",
+    "continent": "Asia",
+    "aliases": [
+      "Brunei Darussalam"
+    ]
+  },
+  {
+    "id": "bt",
+    "name": "Bhutan",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "bw",
+    "name": "Botswana",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "cf",
+    "name": "Central African Republic",
+    "continent": "Africa",
+    "aliases": [
+      "CAR"
+    ]
+  },
+  {
+    "id": "ca",
+    "name": "Canada",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "ch",
+    "name": "Switzerland",
+    "continent": "Europe",
+    "aliases": [
+      "Schweiz"
+    ]
+  },
+  {
+    "id": "cl",
+    "name": "Chile",
+    "continent": "South America",
+    "aliases": []
+  },
+  {
+    "id": "cn",
+    "name": "China",
+    "continent": "Asia",
+    "aliases": [
+      "PRC",
+      "Peoples Republic of China"
+    ]
+  },
+  {
+    "id": "ci",
+    "name": "Côte d’Ivoire",
+    "continent": "Africa",
+    "aliases": [
+      "Ivory Coast"
+    ]
+  },
+  {
+    "id": "cm",
+    "name": "Cameroon",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "cd",
+    "name": "DR Congo",
+    "continent": "Africa",
+    "aliases": [
+      "DRC",
+      "Democratic Republic of the Congo",
+      "Democratic Republic of Congo",
+      "Congo Kinshasa",
+      "Zaire"
+    ]
+  },
+  {
+    "id": "cg",
+    "name": "Republic of the Congo",
+    "continent": "Africa",
+    "aliases": [
+      "Congo",
+      "Congo Brazzaville",
+      "Republic of Congo"
+    ]
+  },
+  {
+    "id": "co",
+    "name": "Colombia",
+    "continent": "South America",
+    "aliases": []
+  },
+  {
+    "id": "km",
+    "name": "Comoros",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "cv",
+    "name": "Cape Verde",
+    "continent": "Africa",
+    "aliases": [
+      "Cabo Verde"
+    ]
+  },
+  {
+    "id": "cr",
+    "name": "Costa Rica",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "cu",
+    "name": "Cuba",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "cy",
+    "name": "Cyprus",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "cz",
+    "name": "Czechia",
+    "continent": "Europe",
+    "aliases": [
+      "Czech Republic"
+    ]
+  },
+  {
+    "id": "de",
+    "name": "Germany",
+    "continent": "Europe",
+    "aliases": [
+      "Deutschland"
+    ]
+  },
+  {
+    "id": "dj",
+    "name": "Djibouti",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "dm",
+    "name": "Dominica",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "dk",
+    "name": "Denmark",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "do",
+    "name": "Dominican Republic",
+    "continent": "North America",
+    "aliases": [
+      "Dominican Rep"
+    ]
+  },
+  {
+    "id": "dz",
+    "name": "Algeria",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "ec",
+    "name": "Ecuador",
+    "continent": "South America",
+    "aliases": []
+  },
+  {
+    "id": "eg",
+    "name": "Egypt",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "er",
+    "name": "Eritrea",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "es",
+    "name": "Spain",
+    "continent": "Europe",
+    "aliases": [
+      "Espana"
+    ]
+  },
+  {
+    "id": "ee",
+    "name": "Estonia",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "et",
+    "name": "Ethiopia",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "fi",
+    "name": "Finland",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "fj",
+    "name": "Fiji",
+    "continent": "Oceania",
+    "aliases": []
+  },
+  {
+    "id": "fr",
+    "name": "France",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "fm",
+    "name": "Micronesia",
+    "continent": "Oceania",
+    "aliases": [
+      "Federated States of Micronesia",
+      "FSM"
+    ]
+  },
+  {
+    "id": "ga",
+    "name": "Gabon",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "gb",
+    "name": "United Kingdom",
+    "continent": "Europe",
+    "aliases": [
+      "UK",
+      "Britain",
+      "Great Britain",
+      "United Kingdom of Great Britain and Northern Ireland"
+    ]
+  },
+  {
+    "id": "ge",
+    "name": "Georgia",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "gh",
+    "name": "Ghana",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "gn",
+    "name": "Guinea",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "gm",
+    "name": "Gambia",
+    "continent": "Africa",
+    "aliases": [
+      "The Gambia"
+    ]
+  },
+  {
+    "id": "gw",
+    "name": "Guinea-Bissau",
+    "continent": "Africa",
+    "aliases": [
+      "Guinea Bissau"
+    ]
+  },
+  {
+    "id": "gq",
+    "name": "Equatorial Guinea",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "gr",
+    "name": "Greece",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "gd",
+    "name": "Grenada",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "gt",
+    "name": "Guatemala",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "gy",
+    "name": "Guyana",
+    "continent": "South America",
+    "aliases": []
+  },
+  {
+    "id": "hn",
+    "name": "Honduras",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "hr",
+    "name": "Croatia",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "ht",
+    "name": "Haiti",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "hu",
+    "name": "Hungary",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "id",
+    "name": "Indonesia",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "in",
+    "name": "India",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "ie",
+    "name": "Ireland",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "ir",
+    "name": "Iran",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "iq",
+    "name": "Iraq",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "is",
+    "name": "Iceland",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "il",
+    "name": "Israel",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "it",
+    "name": "Italy",
+    "continent": "Europe",
+    "aliases": [
+      "Italia"
+    ]
+  },
+  {
+    "id": "jm",
+    "name": "Jamaica",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "jo",
+    "name": "Jordan",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "jp",
+    "name": "Japan",
+    "continent": "Asia",
+    "aliases": [
+      "Nippon"
+    ]
+  },
+  {
+    "id": "kz",
+    "name": "Kazakhstan",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "ke",
+    "name": "Kenya",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "kg",
+    "name": "Kyrgyzstan",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "kh",
+    "name": "Cambodia",
+    "continent": "Asia",
+    "aliases": [
+      "Kampuchea"
+    ]
+  },
+  {
+    "id": "ki",
+    "name": "Kiribati",
+    "continent": "Oceania",
+    "aliases": []
+  },
+  {
+    "id": "kn",
+    "name": "Saint Kitts and Nevis",
+    "continent": "North America",
+    "aliases": [
+      "St Kitts and Nevis",
+      "St Kitts",
+      "Saint Kitts"
+    ]
+  },
+  {
+    "id": "kr",
+    "name": "South Korea",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of Korea",
+      "ROK",
+      "Korea South"
+    ]
+  },
+  {
+    "id": "xk",
+    "name": "Kosovo",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "kw",
+    "name": "Kuwait",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "la",
+    "name": "Laos",
+    "continent": "Asia",
+    "aliases": [
+      "Lao PDR"
+    ]
+  },
+  {
+    "id": "lb",
+    "name": "Lebanon",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "lr",
+    "name": "Liberia",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "ly",
+    "name": "Libya",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "lc",
+    "name": "Saint Lucia",
+    "continent": "North America",
+    "aliases": [
+      "St Lucia"
+    ]
+  },
+  {
+    "id": "li",
+    "name": "Liechtenstein",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "lk",
+    "name": "Sri Lanka",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "ls",
+    "name": "Lesotho",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "lt",
+    "name": "Lithuania",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "lu",
+    "name": "Luxembourg",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "lv",
+    "name": "Latvia",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "ma",
+    "name": "Morocco",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "mc",
+    "name": "Monaco",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "md",
+    "name": "Moldova",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "mg",
+    "name": "Madagascar",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "mv",
+    "name": "Maldives",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "mx",
+    "name": "Mexico",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "mh",
+    "name": "Marshall Islands",
+    "continent": "Oceania",
+    "aliases": []
+  },
+  {
+    "id": "mk",
+    "name": "North Macedonia",
+    "continent": "Europe",
+    "aliases": [
+      "Macedonia"
+    ]
+  },
+  {
+    "id": "ml",
+    "name": "Mali",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "mt",
+    "name": "Malta",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "mm",
+    "name": "Myanmar",
+    "continent": "Asia",
+    "aliases": [
+      "Burma"
+    ]
+  },
+  {
+    "id": "me",
+    "name": "Montenegro",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "mn",
+    "name": "Mongolia",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "mz",
+    "name": "Mozambique",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "mr",
+    "name": "Mauritania",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "mu",
+    "name": "Mauritius",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "mw",
+    "name": "Malawi",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "my",
+    "name": "Malaysia",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "na",
+    "name": "Namibia",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "ne",
+    "name": "Niger",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "ng",
+    "name": "Nigeria",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "ni",
+    "name": "Nicaragua",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "nl",
+    "name": "Netherlands",
+    "continent": "Europe",
+    "aliases": [
+      "Holland"
+    ]
+  },
+  {
+    "id": "no",
+    "name": "Norway",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "np",
+    "name": "Nepal",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "nr",
+    "name": "Nauru",
+    "continent": "Oceania",
+    "aliases": []
+  },
+  {
+    "id": "nz",
+    "name": "New Zealand",
+    "continent": "Oceania",
+    "aliases": [
+      "NZ"
+    ]
+  },
+  {
+    "id": "om",
+    "name": "Oman",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "pk",
+    "name": "Pakistan",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "pa",
+    "name": "Panama",
+    "continent": "North America",
+    "aliases": []
+  },
+  {
+    "id": "pe",
+    "name": "Peru",
+    "continent": "South America",
+    "aliases": []
+  },
+  {
+    "id": "ph",
+    "name": "Philippines",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "pw",
+    "name": "Palau",
+    "continent": "Oceania",
+    "aliases": []
+  },
+  {
+    "id": "pg",
+    "name": "Papua New Guinea",
+    "continent": "Oceania",
+    "aliases": [
+      "PNG"
+    ]
+  },
+  {
+    "id": "pl",
+    "name": "Poland",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "kp",
+    "name": "North Korea",
+    "continent": "Asia",
+    "aliases": [
+      "DPRK",
+      "Korea North",
+      "Democratic Peoples Republic of Korea"
+    ]
+  },
+  {
+    "id": "pt",
+    "name": "Portugal",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "py",
+    "name": "Paraguay",
+    "continent": "South America",
+    "aliases": []
+  },
+  {
+    "id": "ps",
+    "name": "Palestine",
+    "continent": "Asia",
+    "aliases": [
+      "State of Palestine"
+    ]
+  },
+  {
+    "id": "qa",
+    "name": "Qatar",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "ro",
+    "name": "Romania",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "ru",
+    "name": "Russia",
+    "continent": "Europe",
+    "aliases": [
+      "Russian Federation"
+    ]
+  },
+  {
+    "id": "rw",
+    "name": "Rwanda",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "sa",
+    "name": "Saudi Arabia",
+    "continent": "Asia",
+    "aliases": [
+      "KSA"
+    ]
+  },
+  {
+    "id": "sd",
+    "name": "Sudan",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "sn",
+    "name": "Senegal",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "sg",
+    "name": "Singapore",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "sb",
+    "name": "Solomon Islands",
+    "continent": "Oceania",
+    "aliases": []
+  },
+  {
+    "id": "sl",
+    "name": "Sierra Leone",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "sv",
+    "name": "El Salvador",
+    "continent": "North America",
+    "aliases": [
+      "Salvador"
+    ]
+  },
+  {
+    "id": "sm",
+    "name": "San Marino",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "so",
+    "name": "Somalia",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "rs",
+    "name": "Serbia",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "ss",
+    "name": "South Sudan",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "st",
+    "name": "São Tomé and Príncipe",
+    "continent": "Africa",
+    "aliases": [
+      "Sao Tome"
+    ]
+  },
+  {
+    "id": "sr",
+    "name": "Suriname",
+    "continent": "South America",
+    "aliases": []
+  },
+  {
+    "id": "sk",
+    "name": "Slovakia",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "si",
+    "name": "Slovenia",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "se",
+    "name": "Sweden",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "sz",
+    "name": "Eswatini",
+    "continent": "Africa",
+    "aliases": [
+      "Swaziland"
+    ]
+  },
+  {
+    "id": "sc",
+    "name": "Seychelles",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "sy",
+    "name": "Syria",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "td",
+    "name": "Chad",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "tg",
+    "name": "Togo",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "th",
+    "name": "Thailand",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "tj",
+    "name": "Tajikistan",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "tm",
+    "name": "Turkmenistan",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "tl",
+    "name": "Timor-Leste",
+    "continent": "Asia",
+    "aliases": [
+      "East Timor"
+    ]
+  },
+  {
+    "id": "to",
+    "name": "Tonga",
+    "continent": "Oceania",
+    "aliases": []
+  },
+  {
+    "id": "tt",
+    "name": "Trinidad and Tobago",
+    "continent": "North America",
+    "aliases": [
+      "Trinidad"
+    ]
+  },
+  {
+    "id": "tn",
+    "name": "Tunisia",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "tr",
+    "name": "Türkiye",
+    "continent": "Asia",
+    "aliases": [
+      "Turkey"
+    ]
+  },
+  {
+    "id": "tv",
+    "name": "Tuvalu",
+    "continent": "Oceania",
+    "aliases": []
+  },
+  {
+    "id": "tw",
+    "name": "Taiwan",
+    "continent": "Asia",
+    "aliases": [
+      "Republic of China",
+      "Taiwan ROC"
+    ]
+  },
+  {
+    "id": "tz",
+    "name": "Tanzania",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "ug",
+    "name": "Uganda",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "ua",
+    "name": "Ukraine",
+    "continent": "Europe",
+    "aliases": []
+  },
+  {
+    "id": "uy",
+    "name": "Uruguay",
+    "continent": "South America",
+    "aliases": []
+  },
+  {
+    "id": "us",
+    "name": "United States",
+    "continent": "North America",
+    "aliases": [
+      "US",
+      "USA",
+      "America",
+      "United States of America"
+    ]
+  },
+  {
+    "id": "uz",
+    "name": "Uzbekistan",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "va",
+    "name": "Vatican City",
+    "continent": "Europe",
+    "aliases": [
+      "Vatican",
+      "Holy See"
+    ]
+  },
+  {
+    "id": "vc",
+    "name": "Saint Vincent and the Grenadines",
+    "continent": "North America",
+    "aliases": [
+      "St Vincent and the Grenadines",
+      "Saint Vincent",
+      "St Vincent"
+    ]
+  },
+  {
+    "id": "ve",
+    "name": "Venezuela",
+    "continent": "South America",
+    "aliases": []
+  },
+  {
+    "id": "vn",
+    "name": "Vietnam",
+    "continent": "Asia",
+    "aliases": [
+      "Viet Nam"
+    ]
+  },
+  {
+    "id": "vu",
+    "name": "Vanuatu",
+    "continent": "Oceania",
+    "aliases": []
+  },
+  {
+    "id": "ws",
+    "name": "Samoa",
+    "continent": "Oceania",
+    "aliases": []
+  },
+  {
+    "id": "ye",
+    "name": "Yemen",
+    "continent": "Asia",
+    "aliases": []
+  },
+  {
+    "id": "za",
+    "name": "South Africa",
+    "continent": "Africa",
+    "aliases": [
+      "RSA"
+    ]
+  },
+  {
+    "id": "zm",
+    "name": "Zambia",
+    "continent": "Africa",
+    "aliases": []
+  },
+  {
+    "id": "zw",
+    "name": "Zimbabwe",
+    "continent": "Africa",
+    "aliases": []
+  }
+]
