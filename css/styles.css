@@ -456,3 +456,19 @@ form {
   padding-right: 6px;
 }
 #submit[hidden] { display: none; }
+
+@media (max-width: 420px) {
+  nav {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 8px 0;
+  }
+  nav strong {
+    width: 100%;
+  }
+  nav button {
+    flex: 1;
+    justify-content: center;
+    white-space: nowrap;
+  }
+}
