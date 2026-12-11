@@ -1,5 +1,5 @@
-const key = "flag-atlas-v1";
-export function load(ids) {
+const defaultKey = "flag-atlas-v1";
+export function load(ids, key = defaultKey) {
   try {
     const g = JSON.parse(localStorage.getItem(key));
     if (
@@ -19,7 +19,7 @@ export function load(ids) {
     return;
   }
 }
-export function save(game) {
+export function save(game, key = defaultKey) {
   try {
     localStorage.setItem(
       key,

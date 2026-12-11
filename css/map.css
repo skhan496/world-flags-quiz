@@ -1,0 +1,295 @@
+main,
+nav {
+  width: 96%;
+  max-width: 1920px;
+}
+.heading {
+  margin: 14px 0 0;
+}
+.controls {
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 2%;
+  z-index: 5;
+}
+.input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+}
+.overall {
+  width: 38%;
+  margin: 0;
+}
+#feedback {
+  position: absolute;
+  top: 100%;
+  left: 8px;
+  z-index: 3;
+}
+#feedback:not(:empty) {
+  background: white;
+  border-radius: 8px;
+  padding: 6px 12px;
+  color: var(--green);
+  box-shadow: 0 2px 8px #21342422;
+}
+#submit[hidden] {
+  display: none;
+}
+.atlas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(320px, 26vw, 490px);
+  gap: 14px;
+  --size: max(490px, min(68vh, 42vw));
+}
+.card,
+#stats > div,
+#answers {
+  border: 1px solid var(--edge);
+  background: white;
+  border-radius: 13px;
+  overflow: hidden;
+}
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+#world,
+#insets {
+  height: var(--size);
+}
+#insets {
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+#insets .card + .card {
+  margin-top: 12px;
+}
+.caption,
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.caption {
+  padding: 9px 12px;
+  min-height: 44px;
+  font-weight: 650;
+  justify-content: space-between;
+  font-size: 14px;
+}
+.caption button,
+.tools button {
+  padding: 4px 8px;
+  color: #25484a;
+  font-size: 16px;
+  justify-content: center;
+}
+.caption button {
+  font-size: 13px;
+}
+.tools {
+  position: absolute;
+  right: 9px;
+  bottom: 9px;
+  box-shadow: 0 2px 6px #183a4412;
+  border-radius: 10px;
+  gap: 2px;
+}
+.tools button {
+  width: 32px;
+  height: 32px;
+}
+.surface {
+  position: relative;
+  flex: auto;
+  overflow: hidden;
+  background: #e7f3f7;
+}
+#insets .surface {
+  height: clamp(270px, 21vw, 420px);
+}
+.surface svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  position: absolute;
+  inset: 0;
+  stroke: none;
+  cursor: grab;
+  touch-action: none;
+}
+.surface svg:active {
+  cursor: grabbing;
+}
+.surface path {
+  stroke: white;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 0.7;
+  fill: #d0d9de;
+}
+.surface path.context {
+  fill: #f6f8fa;
+}
+.surface path.correct {
+  fill: #059669;
+}
+.surface path.missed {
+  fill: #ffe4e4;
+}
+.surface text {
+  font: 650 12px system-ui;
+  paint-order: stroke;
+  stroke: white;
+  stroke-width: 2.5px;
+  fill: #324957;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+.surface .correct text {
+  fill: #006245;
+  stroke-width: 3.5px;
+}
+.surface .missed text,
+.missed {
+  fill: #b42332;
+  color: #b42332;
+}
+.surface line {
+  stroke: #56747e;
+  stroke-width: 0.8;
+}
+.surface circle {
+  stroke: white;
+  stroke-width: 1;
+  fill: #54727e;
+}
+.surface .correct circle {
+  fill: var(--green);
+}
+.surface .missed circle {
+  fill: #be3542;
+}
+#stats {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  margin: 14px 0;
+}
+#stats > div {
+  padding: 13px;
+}
+#stats .line {
+  flex-wrap: wrap;
+}
+#answers {
+  padding: 14px;
+  margin-bottom: 18px;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+#answers div {
+  columns: 180px;
+  margin-top: 10px;
+  color: var(--green);
+}
+#answers button {
+  display: block;
+  border: none;
+  color: inherit;
+  text-align: left;
+  padding: 4px;
+}
+#answers button.missed {
+  color: #b42332;
+}
+#world .caption {
+  font-size: 15px;
+}
+.atlas.expanded {
+  display: block;
+}
+.expanded #world,
+.expanded #insets .card:not(.large) {
+  display: none;
+}
+.expanded #insets {
+  height: auto;
+  overflow: visible;
+}
+#insets .card.large {
+  margin: 0;
+}
+#insets .large .surface {
+  height: calc(100dvh - 165px);
+  min-height: 220px;
+}
+@media (max-width: 1100px) {
+  #stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 900px) {
+  .atlas {
+    display: block;
+  }
+  #world {
+    height: clamp(310px, 62vw, 560px);
+  }
+  #insets {
+    height: auto;
+    overflow: visible;
+    margin-top: 12px;
+  }
+  #insets .surface {
+    height: clamp(300px, 75vw, 520px);
+  }
+  #insets .folded .surface,
+  #insets .folded .tools {
+    display: none;
+  }
+  #insets .caption {
+    cursor: pointer;
+  }
+  .controls {
+    display: block;
+  }
+  .overall {
+    width: 100%;
+    margin-top: 6px;
+  }
+  #stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  #stats > div {
+    padding: 9px;
+  }
+  #stats .line {
+    font-size: 12px;
+  }
+  main,
+  nav {
+    width: 94%;
+  }
+}
+.surface text {
+  font-weight: 700;
+}
+.caption small {
+  font-size: 12px;
+  color: #576c72;
+}
+#insets .card:not(.large) .surface svg {
+  touch-action: pan-y;
+}
+@media (max-width: 900px) {
+  .surface svg {
+    touch-action: pan-y;
+  }
+}

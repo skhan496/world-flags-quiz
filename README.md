@@ -36,3 +36,31 @@ The country database adapts [mledoze/countries](https://github.com/mledoze/count
 Kyrgyzstan and Syria use updated [flag-icons](https://github.com/lipis/flag-icons) 7.8.0 artwork with backgrounds extended to 5:3 and 3:2 respectively. See [MIT license](assets/flag-icons-LICENSE.txt). Continent silhouettes derive from public-domain [Natural Earth](https://www.naturalearthdata.com/) via world-atlas countries-110m.
 
 To regenerate the dataset and national flags, extract npm packages world-countries@5.1.0 and flag-icons@7.8.0 separately outside the checkout. Run `python3 scripts/import.py /path/to/world-countries/package /path/to/flag-icons/package` from the project root. Review changes and run both test commands.
+
+## World Map Quiz
+
+Open [World Map Quiz](map.html) using the navigation tabs. Type countries in any order without selecting a target. Exact answers score immediately unless they start a longer answer. For example, after typing Niger, keep typing for Nigeria or press Enter or Confirm to score Niger. There is no timeout on ambiguous prefixes. Duplicate guesses and mistakes cost nothing.
+
+The stopwatch starts on input. Map progress uses `flag-atlas-map-v1`, separate from `flag-atlas-v1` for flags. Each quiz restores its score, answers, elapsed time and finished state when you return. Reset Quiz and Give up affect only the current mode.
+
+Drag or zoom the world map, enlarge a regional map, or open a region on mobile. The home control resets the view. Close an enlarged view with Close or Escape. All views share one answer set. When labels would overlap, dots and callouts stand in for some names and question marks. Zoom for detail or select a revealed name in Review answers to locate it on the world map. Give up makes all missed names available in red.
+
+### Geography and licensing
+
+The local TopoJSON derives from [world-atlas 2.0.2](https://github.com/topojson/world-atlas), which distributes [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) 4.1.0 public-domain Admin 0 countries at 1:10 million scale. This is a generalized historical boundary snapshot, unsuitable for navigation or adjudicating claims. It follows that release's de facto boundaries with these quiz conventions.
+
+- Numeric country codes from world-countries 5.1.0 connect shapes to quiz IDs. Kosovo maps explicitly to XK. Taiwan and Palestine each score independently. Multiple polygons share one answer. Somaliland counts with Somalia, Northern Cyprus with Cyprus and Baikonur with Kazakhstan. Unmatched map units (including dependencies) are background.
+- The global view uses Equal Earth. The six Mercator insets use geographic windows, independent of scoring continents. The Pacific view wraps across the date line. Leader lines and markers are display aids, not changes to national borders.
+- Label points use the country dataset, with interior fallback points and overrides for Israel and Vatican City. The source's quantized Vatican polygon has zero area, so its marker at 12.4534° E, 41.9029° N represents it. The build protects short arcs and corrects inverted island rings.
+- Local [D3 7.9.2](assets/vendor/d3-LICENSE) and [TopoJSON Client 3.1.0](assets/vendor/topojson-client-LICENSE) bundles retain their licenses. No map service or build step is required for hosting.
+
+Run `node scripts/validate-map.cjs`, `node --test`, `python3 tests/map-browser.py` and `python3 tests/browser.py` from the project root with the server above running. The map browser test checks label coverage across world and expanded views, including narrow screens.
+
+To rebuild geographic files only, use Node 24 and a separate tools directory.
+
+```sh
+tools_dir=$(mktemp -d)
+npm install --prefix "$tools_dir" --ignore-scripts d3@7.9.2 topojson-client@3.1.0 topojson-simplify@3.0.3 world-atlas@2.0.2 world-countries@5.1.0
+NODE_PATH="$tools_dir/node_modules" node scripts/prepare-map.cjs
+node scripts/validate-map.cjs
+```
