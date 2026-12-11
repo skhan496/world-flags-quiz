@@ -1,9 +1,10 @@
 export const $ = (selector) => document.querySelector(selector);
 const pct = (count, total) => Math.round((count * 1000) / total) / 10 + "%";
-export function board(countries, order) {
+export function board(countries, order, select) {
   const byId = new Map(countries.map((c) => [c.id, c]));
   const cards = order.map((id, i) => {
-    const card = document.createElement("div");
+    const card = document.createElement("button");
+    card.onclick = () => select(id);
     card.innerHTML = `<img draggable="false" src="assets/flags/${id}.svg" alt="Flag ${i + 1}"><span></span>`;
     return card;
   });
@@ -23,10 +24,12 @@ export function board(countries, order) {
     return { members, row };
   });
   $("#total").textContent = countries.length;
-  return ({ correct, ended }) => {
+  return ({ correct, ended }, selected) => {
     cards.forEach((card, i) => {
       const id = order[i],
         ok = correct.has(id);
+      card.disabled = ok || ended;
+      card.setAttribute("aria-pressed", String(!card.disabled && selected === id));
       if ((ok || ended) && !card.className) {
         card.className = ok ? "right" : "missed";
         card.lastChild.textContent = byId.get(id).name;
@@ -43,9 +46,11 @@ export function board(countries, order) {
     $("#percent").textContent = pct(correct.size, countries.length);
     $(".overall progress").max = countries.length;
     $(".overall progress").value = correct.size;
-    $("#guess").disabled = ended;
+    $("#guess").disabled = $("#submit").disabled = ended || !selected;
+    $("#guess").placeholder = selected ? "Type a country name…" : "Select a flag first";
     $("#give").disabled = ended;
     if (ended) {
+      $("#submit").hidden = true;
       $("#guess").value = "";
       $("#feedback").textContent = "";
       $("#guess").placeholder =

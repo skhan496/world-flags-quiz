@@ -1,6 +1,6 @@
 # Flag Atlas
 
-Play a 197-country flag quiz in any order. Type in the search field to score automatically. Accents, case, spaces, common punctuation and many alternative names are optional. A complete answer that also begins a longer answer waits 750 ms for further typing. Enter accepts it immediately. Use DR Congo for Kinshasa and Congo for Brazzaville.
+Play a 197-country flag quiz in any order. Select an unsolved flag and type its country name. Press Enter or click Submit. Wrong guesses leave your score unchanged. Accents, case, spaces, common punctuation and many alternative names are optional. Use DR Congo for Kinshasa and Congo for Brazzaville.
 
 Time starts on the first input and pauses when the page is hidden or closed. The game saves the shuffled order, correct answers, time and final state in local storage for this browser and origin. Use one tab per game. Give up freezes the score and reveals missed answers in red. New game resets the clock and reshuffles.
 

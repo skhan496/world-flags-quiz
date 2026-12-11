@@ -35,24 +35,33 @@ test("six continents", () => {
 });
 test("aliases and prefixes", () => {
   for (const c of countries)
-    for (const alias of c.aliases) assert.equal(match(alias).id, c.id);
-  for (const a of ["Niger", "Dominica", "Guinea", "UK", "US"])
-    assert(match(a).wait);
-  assert.equal(match("  Cote d'Ivoire ").id, "ci");
-  assert.equal(match("U.S.A.").id, "us");
-  assert.equal(match("Ukraine").id, "ua");
-  assert.equal(match("Nigeria").id, "ng");
+    for (const alias of c.aliases) assert.equal(match(alias), c.id);
+  assert.equal(match("Niger"), "ne");
+  assert.equal(match("  Cote d'Ivoire "), "ci");
+  assert.equal(match("U.S.A."), "us");
+  assert.equal(match("Ukraine"), "ua");
+  assert.equal(match("Nigeria"), "ng");
 });
 test("full game, stable positions, invalid and repeat guesses", () => {
   const game = newGame(ids),
     order = [...game.order];
   assert.deepEqual(new Set(order), new Set(ids));
-  assert(!score(game, match("invalid").id));
+  assert(!score(game, "mv", match("invalid")));
   for (const c of countries) {
-    assert(score(game, match(c.name).id));
-    assert(!score(game, c.id));
+    assert(score(game, c.id, match(c.name)));
+    assert(!score(game, c.id, c.id));
   }
   assert.deepEqual(game.order, order);
   assert(game.ended);
   assert.equal(game.correct.size, 197);
+});
+
+test("only the selected flag can score", () => {
+  const game = newGame(ids);
+  assert(!score(game, null, match("Fiji")));
+  assert(!score(game, "mv", match("Fiji")));
+  assert(!score(game, "mv", match("USA")));
+  assert.equal(game.correct.size, 0);
+  assert(score(game, "mv", match("Maldives")));
+  assert.deepEqual([...game.correct], ["mv"]);
 });

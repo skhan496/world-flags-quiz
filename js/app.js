@@ -6,12 +6,11 @@ const countries = await fetch("data/countries.json").then((r) => r.json());
 const ids = countries.map((c) => c.id);
 const game = load(ids) ?? newGame(ids);
 const match = matcher(countries),
-  render = board(countries, game.order);
+  render = board(countries, game.order, select);
 const input = $("#guess"),
   dialog = $("dialog");
 let last = null,
-  pending,
-  notice;
+  selected;
 function tick() {
   const now = performance.now();
   if (last !== null) {
@@ -49,36 +48,36 @@ window.addEventListener("pageshow", () => {
   if (game.elapsed) resume();
 });
 
-function guess(force = false) {
-  clearTimeout(pending);
-  if (game.ended || dialog.open) return;
+function select(id) {
+  if (game.ended || game.correct.has(id)) return;
+  if (selected !== id) input.value = "";
+  selected = id;
+  $("#feedback").textContent = "";
+  render(game, selected);
+  input.focus({ preventScroll: true });
+}
+
+input.addEventListener("input", () => {
   resume();
-  const { id, wait } = match(input.value);
-  if (!id) return;
-  if (wait && !force) {
-    pending = setTimeout(() => guess(true), 750);
+  $("#feedback").textContent = "";
+});
+input.form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  if (!selected || game.ended || dialog.open) return;
+  if (!score(game, selected, match(input.value))) {
+    $("#feedback").textContent = "Incorrect. Try again!";
+    input.focus({ preventScroll: true });
+    input.select();
     return;
   }
-  const added = score(game, id);
+  selected = null;
   input.value = "";
-  const name = countries.find((c) => c.id === id).name;
-  $("#feedback").textContent = added ? "✓ " + name : "Already guessed";
-  clearTimeout(notice);
-  notice = setTimeout(() => ($("#feedback").textContent = ""), 1600);
+  $("#feedback").textContent = "";
   sync();
   render(game);
-}
-input.addEventListener("input", (e) => {
-  clearTimeout(pending);
-  if (!e.isComposing) guess();
 });
-input.addEventListener("keydown", (e) => {
-  if (e.key === "Enter" && !e.isComposing) guess(true);
-});
-if (matchMedia("(pointer:fine)").matches) input.focus();
 
 function ask(restart) {
-  clearTimeout(pending);
   dialog.returnValue = "";
   $("#question").textContent = restart ? "Start a new game?" : "Give up?";
   $("#message").textContent = restart
