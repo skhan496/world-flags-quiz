@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>World Map Quiz · Flag Atlas</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/map.css" />
+    <script defer src="assets/vendor/d3.min.js"></script>
+    <script defer src="assets/vendor/topojson-client.min.js"></script>
+    <script type="module" src="js/map/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong
+          ><svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <ellipse cx="12" cy="12" rx="4.5" ry="10" />
+            <path d="M2 12h20M4 6.2Q12 10 20 6.2M4 17.8Q12 14 20 17.8" /></svg
+          >Flag Atlas</strong
+        >
+        <div class="tabs">
+          <a href="./">Flag Quiz</a>
+          <a href="map.html" aria-current="page">World Map Quiz</a>
+        </div>
+        <button id="reset">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 5v14M19 5 8 12l11 7Z" />
+          </svg>
+          Reset Quiz
+        </button>
+        <button id="give">
+          <svg viewBox="0 0 24 24">
+            <path d="M5 21V4q4-3 8 0t7 0v10q-3 3-7 0t-8 0" /></svg
+          >Give up
+        </button>
+      </nav>
+    </header>
+    <main>
+      <div class="heading">
+        <h1>World Map Quiz</h1>
+        <div class="timer">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="14" r="8.5" />
+            <path d="M10 2h4m-2 0v3m6 3 2-2m-8 4v4l3 2" /></svg
+          ><time>00:00</time>
+        </div>
+      </div>
+      <p hidden id="warning">
+        Browser storage unavailable. Progress won’t be saved.
+      </p>
+      <div class="quiz">
+        <section class="controls">
+          <form class="input">
+            <svg viewBox="0 0 24 24">
+              <circle cx="10" cy="10" r="7" />
+              <path d="m15 15 6 6" /></svg
+            ><input
+              id="guess"
+              aria-label="Country name"
+              placeholder="Type a country name…"
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+            />
+            <button id="submit" hidden>Confirm</button>
+          </form>
+          <div id="feedback" role="status"></div>
+          <div class="overall">
+            <div><b id="score">0</b> / <span id="total"></span> guessed</div>
+            <progress aria-label="Overall progress" value="0"></progress
+            ><b id="percent">0%</b>
+          </div>
+        </section>
+        <div class="atlas">
+          <section id="world" class="card"></section>
+          <section id="insets" aria-label="Regional maps"></section>
+        </div>
+        <section id="stats" aria-label="Continent progress"></section>
+        <details id="answers" hidden>
+          <summary>Review answers</summary>
+          <div></div>
+        </details>
+      </div>
+    </main>
+    <dialog aria-labelledby="question">
+      <h2 id="question"></h2>
+      <p id="message"></p>
+      <form method="dialog">
+        <button value="cancel" autofocus>Cancel</button
+        ><button value="yes" id="confirm"></button>
+      </form>
+    </dialog>
+  </body>
+</html>
