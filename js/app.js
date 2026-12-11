@@ -77,33 +77,57 @@ input.form.addEventListener("submit", (event) => {
   render(game);
 });
 
-function ask(restart) {
-  dialog.returnValue = "";
-  $("#question").textContent = restart ? "Start a new game?" : "Give up?";
-  $("#message").textContent = restart
-    ? "Your score and time will reset and the flags will shuffle."
-    : "Your score and time will freeze. The remaining answers will appear in red.";
-  $("#confirm").textContent = restart ? "New game" : "Give up";
-  dialog.onclose = () => {
-    if (dialog.returnValue !== "yes") {
-      input.focus();
-      return;
-    }
-    if (restart) {
-      last = null;
-      Object.assign(game, newGame(ids));
-      save(game);
-      location.reload();
-    } else {
-      game.ended = true;
-      sync();
-      render(game);
-    }
+function bindConfirmation(button, question, message, onConfirm) {
+  button.onclick = () => {
+    dialog.returnValue = "";
+    $("#question").textContent = question;
+    $("#message").textContent = message;
+    $("#confirm").textContent = button.textContent.trim();
+    dialog.onclose = () => {
+      if (dialog.returnValue === "yes") onConfirm();
+      else input.focus();
+    };
+    dialog.showModal();
   };
-  dialog.showModal();
 }
-$("#give").onclick = () => ask(false);
-$("#restart").onclick = () => ask(true);
+
+bindConfirmation(
+  $("#reset"),
+  "Reset quiz?",
+  "Your answers, score and time will reset. The flags will stay in place.",
+  () => {
+    last = null;
+    selected = null;
+    game.correct.clear();
+    game.elapsed = 0;
+    game.ended = false;
+    input.value = "";
+    $("#feedback").textContent = "";
+    sync();
+    render(game);
+  },
+);
+bindConfirmation(
+  $("#restart"),
+  "Start a new game?",
+  "Your score and time will reset and the flags will shuffle.",
+  () => {
+    last = null;
+    Object.assign(game, newGame(ids));
+    save(game);
+    location.reload();
+  },
+);
+bindConfirmation(
+  $("#give"),
+  "Give up?",
+  "Your score and time will freeze. The remaining answers will appear in red.",
+  () => {
+    game.ended = true;
+    sync();
+    render(game);
+  },
+);
 $("#toggle").onclick = () => {
   const open = $("#regions").classList.toggle("open");
   $("#toggle").setAttribute("aria-expanded", open);

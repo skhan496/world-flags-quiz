@@ -45,6 +45,9 @@ with sync_playwright() as p:
     for sel in ['#guess','#regions']:
         assert 0 <= page.locator(sel).bounding_box()['y'] < 50
     page.locator('#grid button:enabled').first.click()
+    page.click('#reset')
+    page.click('[value=cancel]')
+    assert page.inner_text('#score') == '2' and guess.is_enabled()
     page.click('#give')
     page.click('[value=cancel]')
     assert guess.is_enabled()
@@ -60,9 +63,31 @@ with sync_playwright() as p:
         page.set_viewport_size({'width':width,'height':800})
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),width
         assert page.evaluate('Array.from(document.querySelectorAll("#grid span")).every(x=>x.offsetHeight<=30)'),width
+    def reset_quiz():
+        page.click('#reset')
+        page.click('#confirm')
+        page.wait_for_function("document.querySelector('#score').textContent === '0'")
+        assert page.evaluate(order) == original
+        assert not page.inner_text('#grid').strip()
+        assert page.locator('#grid button:enabled[aria-pressed=false]').count() == 197
+        assert page.locator('.right, .missed').count() == 0
+        assert guess.is_disabled() and not guess.input_value() and submit.is_visible()
+        assert page.inner_text('time') == '00:00'
+        assert page.evaluate('Array.from(document.querySelectorAll("progress")).every(x=>x.value===0)')
+
+    reset_quiz()
+    maldives.click()
+    guess.fill('Maldives')
+    guess.press('Enter')
+    page.locator('#grid button:enabled').first.click()
+    guess.fill('pending')
+    reset_quiz()
+    page.reload(wait_until='networkidle')
+    assert page.evaluate(order) == original and page.inner_text('#score') == '0'
+    assert page.inner_text('time') == '00:00'
     page.click('#restart')
-    page.click('#confirm')
-    page.wait_for_selector('#grid button:enabled')
+    with page.expect_navigation(wait_until="networkidle"):
+        page.click('#confirm')
     assert page.evaluate(order) != original
     page.evaluate('''async ()=>{
       const input=document.querySelector("input")

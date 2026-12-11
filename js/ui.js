@@ -30,7 +30,11 @@ export function board(countries, order, select) {
         ok = correct.has(id);
       card.disabled = ok || ended;
       card.setAttribute("aria-pressed", String(!card.disabled && selected === id));
-      if ((ok || ended) && !card.className) {
+      if (!card.disabled && card.className) {
+        card.className = "";
+        card.lastChild.textContent = "";
+        card.lastChild.className = "";
+      } else if (card.disabled && !card.className) {
         card.className = ok ? "right" : "missed";
         card.lastChild.textContent = byId.get(id).name;
         if (byId.get(id).name.length > 21) card.lastChild.className = "long";
@@ -49,8 +53,8 @@ export function board(countries, order, select) {
     $("#guess").disabled = $("#submit").disabled = ended || !selected;
     $("#guess").placeholder = selected ? "Type a country name…" : "Select a flag first";
     $("#give").disabled = ended;
+    $("#submit").hidden = ended;
     if (ended) {
-      $("#submit").hidden = true;
       $("#guess").value = "";
       $("#feedback").textContent = "";
       $("#guess").placeholder =
